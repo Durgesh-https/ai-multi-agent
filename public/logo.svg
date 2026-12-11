@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c6a0ff"/><stop offset=".52" stop-color="#9362f4"/><stop offset="1" stop-color="#6940d8"/></linearGradient>
+    <linearGradient id="tentacle" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b78bff"/><stop offset="1" stop-color="#7044db"/></linearGradient>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#62e8ff"/><stop offset="1" stop-color="#17b5f5"/></linearGradient>
+    <linearGradient id="cubeSide" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#168aff"/><stop offset="1" stop-color="#1457d9"/></linearGradient>
+    <radialGradient id="bg"><stop stop-color="#f7fbff"/><stop offset="1" stop-color="#dceaff"/></radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1024" height="1024" rx="100" fill="url(#bg)"/>
+  <!-- orbit and floating accents -->
+  <ellipse cx="520" cy="750" rx="360" ry="55" fill="#8bb5ff" opacity=".25"/>
+  <path d="M143 710 C165 445 815 350 887 650 C922 790 520 884 220 747" fill="none" stroke="#5dd9ff" stroke-width="22" stroke-linecap="round" opacity=".85"/>
+  <path d="M165 710 C180 470 795 385 855 642" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <circle cx="180" cy="590" r="31" fill="#7b68f4" stroke="#fff" stroke-width="7"/><circle cx="855" cy="642" r="40" fill="#39c7ff" stroke="#fff" stroke-width="7"/><circle cx="735" cy="395" r="25" fill="#9c7aff"/><circle cx="250" cy="380" r="18" fill="#68a7ff"/>
+  <path d="M790 240 l25 -60 25 60 60 25 -60 25 -25 60 -25 -60 -60 -25z" fill="#2787ff"/><circle cx="205" cy="255" r="12" fill="#67baff"/><circle cx="860" cy="340" r="10" fill="#70bfff"/>
+  <!-- tentacles behind head -->
+  <g stroke="#4930a8" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M390 620 C255 650 205 720 255 800 C290 860 370 850 380 790 C390 755 355 740 330 758" fill="url(#tentacle)"/>
+    <path d="M480 650 C420 780 435 880 515 890 C580 895 605 830 560 800 C540 785 520 810 520 830" fill="url(#tentacle)"/>
+    <path d="M590 650 C650 790 720 865 790 820 C835 790 810 730 770 745 C750 750 750 775 770 785" fill="url(#tentacle)"/>
+    <path d="M650 590 C760 625 840 690 815 755 C795 800 735 780 740 745 C745 725 765 720 780 735" fill="url(#tentacle)"/>
+    <path d="M335 600 C240 560 185 590 190 655 C195 710 255 720 275 680 C285 660 270 640 250 645" fill="url(#tentacle)"/>
+  </g>
+  <!-- suction cups -->
+  <g fill="#f5a8d5" stroke="#d67ac0" stroke-width="5"><ellipse cx="300" cy="760" rx="19" ry="14"/><ellipse cx="340" cy="805" rx="17" ry="13"/><ellipse cx="500" cy="825" rx="20" ry="14"/><ellipse cx="550" cy="850" rx="17" ry="13"/><ellipse cx="755" cy="795" rx="20" ry="14"/><ellipse cx="790" cy="760" rx="17" ry="13"/><ellipse cx="230" cy="660" rx="18" ry="13"/><ellipse cx="265" cy="690" rx="17" ry="13"/></g>
+  <!-- octopus head/body -->
+  <path d="M285 540 C230 430 270 270 390 205 C500 145 650 190 720 300 C790 405 770 555 680 625 C600 690 400 690 315 620 Z" fill="url(#body)" stroke="#4b32a9" stroke-width="24"/>
+  <path d="M310 360 C330 250 445 190 540 220 C420 230 350 320 350 430 C350 535 430 605 535 620 C410 650 280 550 310 360Z" fill="#cbb0ff" opacity=".23"/>
+  <ellipse cx="390" cy="275" rx="35" ry="18" fill="#e4d2ff" opacity=".55" transform="rotate(-30 390 275)"/><ellipse cx="650" cy="290" rx="25" ry="13" fill="#e4d2ff" opacity=".5" transform="rotate(25 650 290)"/>
+  <!-- face -->
+  <ellipse cx="420" cy="440" rx="54" ry="70" fill="#21164d"/><ellipse cx="620" cy="420" rx="52" ry="66" fill="#21164d"/><ellipse cx="400" cy="415" rx="18" ry="22" fill="#fff"/><ellipse cx="600" cy="397" rx="17" ry="21" fill="#fff"/>
+  <ellipse cx="345" cy="505" rx="45" ry="26" fill="#ff9fc7" opacity=".75"/><ellipse cx="690" cy="490" rx="43" ry="25" fill="#ff9fc7" opacity=".75"/>
+  <path d="M485 470 Q520 510 560 470 Q555 535 520 535 Q490 520 485 470Z" fill="#43204f"/><path d="M510 514 Q525 535 548 518 Q535 550 515 536Z" fill="#ff678f"/>
+  <!-- front tentacles arms -->
+  <path d="M385 590 C330 640 350 710 420 710 C470 710 490 660 455 635 C430 615 405 635 410 660" fill="url(#tentacle)" stroke="#4b32a9" stroke-width="20"/>
+  <path d="M680 585 C730 625 745 700 690 715 C645 730 620 685 650 660 C670 645 690 660 685 675" fill="url(#tentacle)" stroke="#4b32a9" stroke-width="20"/>
+  <!-- AI cube -->
+  <g filter="url(#glow)"><path d="M440 575 L570 505 L710 575 L570 650 Z" fill="url(#cubeTop)" stroke="#c9fbff" stroke-width="10"/><path d="M440 575 L570 650 L570 805 L440 725 Z" fill="#1aa8f6" stroke="#c9fbff" stroke-width="10"/><path d="M570 650 L710 575 L710 730 L570 805 Z" fill="url(#cubeSide)" stroke="#c9fbff" stroke-width="10"/></g>
+  <text x="635" y="720" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="800" fill="#fff">AI</text>
+  <!-- orbit foreground -->
+  <path d="M150 735 C260 860 740 870 890 650" fill="none" stroke="#83eaff" stroke-width="16" stroke-linecap="round" opacity=".95"/>
+  <circle cx="270" cy="800" r="36" fill="#8d77ff" stroke="#fff" stroke-width="7"/><circle cx="830" cy="675" r="32" fill="#39d0ff" stroke="#fff" stroke-width="7"/>
+  <!-- ground -->
+  <ellipse cx="520" cy="920" rx="360" ry="35" fill="#75a9ff" opacity=".45"/>
+</svg>
