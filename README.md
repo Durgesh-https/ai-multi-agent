@@ -104,8 +104,6 @@ pnpm prisma migrate deploy
 bash
 pnpm dev
 
-Open: http://localhost:3000
-
 📈 Future Enhancements
 Multi-agent collaboration.
 Advanced workflow branching.
