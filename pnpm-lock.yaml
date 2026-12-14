@@ -18,17 +18,17 @@ importers:
         specifier: ^1.1.10
         version: 1.1.10(react@19.2.8)
       '@langchain/core':
-        specifier: ^1.2.14
-        version: 1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
+        specifier: ^1.5.4
+        version: 1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
       '@langchain/google':
         specifier: ^0.2.20
-        version: 0.2.20(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(supports-color@7.2.0)
+        version: 0.2.20(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(supports-color@7.2.0)
       '@langchain/langgraph':
         specifier: ^1.4.18
-        version: 1.4.18(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(zod@4.6.5)
+        version: 1.4.18(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(zod@4.6.5)
       '@langchain/openai':
         specifier: ^1.6.1
-        version: 1.6.1(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(undici@7.30.0)
+        version: 1.6.1(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(undici@7.30.0)
       '@prisma/adapter-pg':
         specifier: ^7.10.0
         version: 7.10.0
@@ -100,7 +100,7 @@ importers:
         version: 3.8.0(@types/react@19.3.0)(react-dom@19.2.8(react@19.2.8))(react-is@16.13.1)(react@19.2.8)(redux@5.0.1)
       shadcn:
         specifier: ^4.21.0
-        version: 4.21.0(@cfworker/json-schema@4.1.1)(supports-color@7.2.0)(typescript@5.9.3)
+        version: 4.21.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(typescript@5.9.3)
       tw-animate-css:
         specifier: ^1.4.0
         version: 1.4.0
@@ -390,8 +390,8 @@ packages:
   '@better-fetch/fetch@1.3.2':
     resolution: {integrity: sha512-Gs7n99b5tqUC6cQAPbV0uED3IraHB6xQbHLQ/C3l7ZFafHScOx9pQ+DYmP5blbLFShVWLqxNUlI9wi4xU/X+ow==}
 
-  '@cfworker/json-schema@4.1.1':
-    resolution: {integrity: sha512-gAmrUZSGtKc3AiBL71iNWxDsyUC5uMaKKGdvzYsBoTW/xi42JQHl7eKV2OYzCUqvc+D2RCcf7EXY2iCyFIk6og==}
+  '@cfworker/json-schema@4.1.8':
+    resolution: {integrity: sha512-VwbbNDbsYFimYnp9xSdm37HwWj8EAomlWWdPB37wzxUF6CREMB5jXvJB2+/EwLiOVmbyotefzWekLWCwVhMM8Q==}
 
   '@date-fns/tz@1.5.0':
     resolution: {integrity: sha512-lwYN/vDPeNRULcepoE/LO2Pgx+7/RV+S9ARfbc9lr2DtGkOD7pAiruHvbR1RX3Qyf6ja47EWJDMsNK5vK08DJg==}
@@ -856,8 +856,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@langchain/core@1.2.14':
-    resolution: {integrity: sha512-NP+FZMDO8kzVf79kiVHByveErVbTc1kUm0OvJuASxy5dt2xo/m7mi4O0npskU71A9h0vke3YUDYEciiAsXdCoA==}
+  '@langchain/core@1.5.4':
+    resolution: {integrity: sha512-q2uxvUAa0jI/P7keD2jD+3862D34hQJca4nSYT2/hlobNsp9aW3yGsqhYUCq8QjmbVN1bwrb89JZOsXOMNh7og==}
     engines: {node: '>=20'}
 
   '@langchain/google@0.2.20':
@@ -3400,15 +3400,18 @@ packages:
     resolution: {integrity: sha512-hHaB8C/rfzDDtr/t8YZwxAuPJTT0zHyaPoVzcXwDYhYNAgH/4sIfVhi/XLLIY+bL/FqaIJnjATDbi8ObSELmxg==}
     engines: {node: '>=22.0.0'}
 
-  langsmith@0.10.5:
-    resolution: {integrity: sha512-VUh6LQYGb+wjmMz5Ulazqx1rUHLbWi2XZvVkSHfxDjz6V7u9TJOB6jW5CC84xcpffu7Jr1MZpBbEz3gg972HbA==}
+  langsmith@0.14.6:
+    resolution: {integrity: sha512-vlYnp0jO4Y2nprLEw7tCDmrChOGkQm26F+DZAQsA9r8oMyCv+axg8QPVph6bVyK6E+A9vWB8y1DTf4fNUMJWdg==}
     peerDependencies:
+      '@modelcontextprotocol/sdk': '*'
       '@opentelemetry/api': '*'
       '@opentelemetry/exporter-trace-otlp-proto': '*'
       '@opentelemetry/sdk-trace-base': '*'
       openai: '*'
       ws: '>=7'
     peerDependenciesMeta:
+      '@modelcontextprotocol/sdk':
+        optional: true
       '@opentelemetry/api':
         optional: true
       '@opentelemetry/exporter-trace-otlp-proto':
@@ -4712,6 +4715,9 @@ packages:
   zod@4.6.5:
     resolution: {integrity: sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==}
 
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
+
   zustand@4.5.7:
     resolution: {integrity: sha512-CHOUy7mu3lbD6o6LJLfllpjkzhHXSBlX8B9+qPddUsIfeF5S/UZ5q0kmCsnRqT1UHFQZchNFDDzMbQsuesHWlw==}
     engines: {node: '>=12.7.0'}
@@ -5020,7 +5026,7 @@ snapshots:
 
   '@better-fetch/fetch@1.3.2': {}
 
-  '@cfworker/json-schema@4.1.1': {}
+  '@cfworker/json-schema@4.1.8': {}
 
   '@date-fns/tz@1.5.0': {}
 
@@ -5374,38 +5380,39 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5))':
+  '@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5))':
     dependencies:
-      '@cfworker/json-schema': 4.1.1
+      '@cfworker/json-schema': 4.1.8
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
-      langsmith: 0.10.5(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
+      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
       mustache: 4.2.0
       p-queue: 6.6.2
-      zod: 4.6.5
+      zod: 4.6.7
     transitivePeerDependencies:
+      - '@modelcontextprotocol/sdk'
       - '@opentelemetry/api'
       - '@opentelemetry/exporter-trace-otlp-proto'
       - '@opentelemetry/sdk-trace-base'
       - openai
       - ws
 
-  '@langchain/google@0.2.20(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(supports-color@7.2.0)':
+  '@langchain/google@0.2.20(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(supports-color@7.2.0)':
     dependencies:
-      '@langchain/core': 1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
+      '@langchain/core': 1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
       eventsource-parser: 4.1.3
       google-auth-library: 11.4.0(supports-color@7.2.0)
       jose: 6.3.1
     transitivePeerDependencies:
       - supports-color
 
-  '@langchain/langgraph-checkpoint@1.1.5(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))':
+  '@langchain/langgraph-checkpoint@1.1.5(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))':
     dependencies:
-      '@langchain/core': 1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
+      '@langchain/core': 1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
 
-  '@langchain/langgraph-sdk@1.12.0(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@langchain/langgraph-sdk@1.12.0(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
-      '@langchain/core': 1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
+      '@langchain/core': 1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
       '@langchain/protocol': 0.0.19
       '@types/json-schema': 7.0.15
       p-queue: 9.3.3
@@ -5414,11 +5421,11 @@ snapshots:
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
 
-  '@langchain/langgraph@1.4.18(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(zod@4.6.5)':
+  '@langchain/langgraph@1.4.18(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(zod@4.6.5)':
     dependencies:
-      '@langchain/core': 1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
-      '@langchain/langgraph-checkpoint': 1.1.5(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))
-      '@langchain/langgraph-sdk': 1.12.0(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@langchain/core': 1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
+      '@langchain/langgraph-checkpoint': 1.1.5(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))
+      '@langchain/langgraph-sdk': 1.12.0(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@langchain/protocol': 0.0.19
       '@standard-schema/spec': 1.1.0
       zod: 4.6.5
@@ -5426,9 +5433,9 @@ snapshots:
       - react
       - react-dom
 
-  '@langchain/openai@1.6.1(@langchain/core@1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(undici@7.30.0)':
+  '@langchain/openai@1.6.1(@langchain/core@1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)))(undici@7.30.0)':
     dependencies:
-      '@langchain/core': 1.2.14(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
+      '@langchain/core': 1.5.4(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5))
       js-tiktoken: 1.0.21
       openai: 7.25.0(undici@7.30.0)(zod@4.6.5)
       zod: 4.6.5
@@ -5441,7 +5448,7 @@ snapshots:
 
   '@langchain/protocol@0.0.19': {}
 
-  '@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.1)(supports-color@7.2.0)(zod@3.25.76)':
+  '@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@3.25.76)':
     dependencies:
       '@hono/node-server': 2.1.3(hono@4.13.11)
       ajv: 8.20.0
@@ -5454,16 +5461,41 @@ snapshots:
       express: 5.2.1(supports-color@7.2.0)
       express-rate-limit: 8.7.0(express@5.2.1(supports-color@7.2.0))(supports-color@7.2.0)
       hono: 4.13.11
-      jose: 6.2.12
+      jose: 6.3.1
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
       raw-body: 3.0.2
       zod: 3.25.76
       zod-to-json-schema: 3.25.2(zod@3.25.76)
     optionalDependencies:
-      '@cfworker/json-schema': 4.1.1
+      '@cfworker/json-schema': 4.1.8
     transitivePeerDependencies:
       - supports-color
+
+  '@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5)':
+    dependencies:
+      '@hono/node-server': 2.1.3(hono@4.13.11)
+      ajv: 8.20.0
+      ajv-formats: 3.0.1(ajv@8.20.0)
+      content-type: 1.0.5
+      cors: 2.8.6
+      cross-spawn: 7.0.6
+      eventsource: 3.0.7
+      eventsource-parser: 3.1.1
+      express: 5.2.1(supports-color@7.2.0)
+      express-rate-limit: 8.7.0(express@5.2.1(supports-color@7.2.0))(supports-color@7.2.0)
+      hono: 4.13.11
+      jose: 6.3.1
+      json-schema-typed: 8.0.2
+      pkce-challenge: 5.0.1
+      raw-body: 3.0.2
+      zod: 4.6.5
+      zod-to-json-schema: 3.25.2(zod@4.6.5)
+    optionalDependencies:
+      '@cfworker/json-schema': 4.1.8
+    transitivePeerDependencies:
+      - supports-color
+    optional: true
 
   '@napi-rs/wasm-runtime@1.2.4(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)':
     dependencies:
@@ -8075,10 +8107,11 @@ snapshots:
 
   kysely@0.29.6: {}
 
-  langsmith@0.10.5(openai@7.25.0(undici@7.30.0)(zod@4.6.5)):
+  langsmith@0.14.6(@modelcontextprotocol/sdk@1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5))(openai@7.25.0(undici@7.30.0)(zod@4.6.5)):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
+      '@modelcontextprotocol/sdk': 1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@4.6.5)
       openai: 7.25.0(undici@7.30.0)(zod@4.6.5)
 
   language-subtag-registry@0.3.23: {}
@@ -8922,14 +8955,14 @@ snapshots:
 
   setprototypeof@1.2.0: {}
 
-  shadcn@4.21.0(@cfworker/json-schema@4.1.1)(supports-color@7.2.0)(typescript@5.9.3):
+  shadcn@4.21.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(typescript@5.9.3):
     dependencies:
       '@babel/core': 7.29.7(supports-color@7.2.0)
       '@babel/parser': 7.29.9
       '@babel/plugin-transform-typescript': 7.29.9(@babel/core@7.29.7(supports-color@7.2.0))(supports-color@7.2.0)
       '@babel/preset-typescript': 7.29.7(@babel/core@7.29.7(supports-color@7.2.0))(supports-color@7.2.0)
       '@dotenvx/dotenvx': 1.75.1
-      '@modelcontextprotocol/sdk': 1.31.0(@cfworker/json-schema@4.1.1)(supports-color@7.2.0)(zod@3.25.76)
+      '@modelcontextprotocol/sdk': 1.31.0(@cfworker/json-schema@4.1.8)(supports-color@7.2.0)(zod@3.25.76)
       '@types/validate-npm-package-name': 4.0.2
       browserslist: 4.29.2
       cn: 0.2.6
@@ -9450,6 +9483,11 @@ snapshots:
     dependencies:
       zod: 3.25.76
 
+  zod-to-json-schema@3.25.2(zod@4.6.5):
+    dependencies:
+      zod: 4.6.5
+    optional: true
+
   zod-validation-error@4.0.2(zod@4.6.5):
     dependencies:
       zod: 4.6.5
@@ -9457,6 +9495,8 @@ snapshots:
   zod@3.25.76: {}
 
   zod@4.6.5: {}
+
+  zod@4.6.7: {}
 
   zustand@4.5.7(@types/react@19.3.0)(immer@11.1.18)(react@19.2.8):
     dependencies:

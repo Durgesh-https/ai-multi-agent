@@ -15,7 +15,7 @@
     "@base-ui/react": "^1.8.0",
     "@hugeicons/core-free-icons": "^4.3.5",
     "@hugeicons/react": "^1.1.10",
-    "@langchain/core": "^1.2.14",
+    "@langchain/core": "^1.5.4",
     "@langchain/google": "^0.2.20",
     "@langchain/langgraph": "^1.4.18",
     "@langchain/openai": "^1.6.1",
