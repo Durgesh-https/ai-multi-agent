@@ -1,36 +1,137 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🤖 AI Agent Builder – Visual AI Workflow Platform
 
-## Getting Started
+Live Demo: https://.com
 
-First, run the development server:
+A full-stack AI Agent Builder platform that enables users to create, configure, and execute intelligent AI agents through an interactive drag-and-drop workflow editor.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
+Built using Next.js, React, LangGraph, and PostgreSQL, the platform combines AI orchestration, external tool integrations, configurable agent memory, and real-time streaming to simplify AI workflow development.
+
+🚀 Key Features
+🔐 GitHub Authentication: Secure OAuth authentication using Better Auth.
+🤖 Agent Management: Create, configure, manage, and delete AI agents.
+🎨 Visual Workflow Builder: Drag-and-drop workflow editor using React Flow (Start → Agent → End).
+⚡ AI Execution Engine: LangGraph-powered orchestration with Google Gemini.
+🔧 Tool Integrations: Calculator, Weather, Web Search, GitHub tools, and custom HTTP APIs.
+🧠 Agent Memory: Enable or disable memory for individual agents.
+📚 Ready-Made Templates: Weather, Web Research, and PR Review agents.
+💬 Interactive Playground: Test agents with real-time streaming responses and tool execution status.
+🛡️ Execution Safety: Configurable runtime safety limits and input validation.
+🧠 System Architecture
+text
+User
+|
+v
+Next.js Application
+|
+v
+GitHub Authentication
+|
+v
+Agent Dashboard
+|
+v
+Visual Workflow Builder
+|
+v
+LangGraph Runtime
+|
++--------+---------+
+| | |
+v v v
+Gemini Web External
+Search Tools
+| | |
++--------+---------+
+|
+v
+Agent Response
+|
+v
+Streaming Chat
+
+PostgreSQL + Prisma
+Data Persistence
+
+🛠️ Technology Stack
+Category Technologies
+Frontend Next.js 16, React 19, TypeScript
+Styling Tailwind CSS v4, shadcn/ui
+Workflow Builder React Flow (XYFlow)
+State Management Zustand, TanStack Query
+Authentication Better Auth, GitHub OAuth
+Database PostgreSQL, Prisma 7
+AI Orchestration LangChain, LangGraph
+AI Model Google Gemini
+Integrations Tavily, Open-Meteo, GitHub REST API
+Validation Zod
+Tools pnpm, ESLint
+⚙️ Getting Started
+
+1. Clone the Repository
+
+bash
+git clone https://github.com/Durgesh-https/ai-multi-agent.git
+cd ai-multi-agent
+
+2. Install Dependencies
+
+bash
+pnpm install
+
+3. Configure Environment Variables
+
+Create a .env file:
+
+env
+DATABASE_URL="your_postgresql_connection_string"
+
+BETTER_AUTH_SECRET="your_auth_secret"
+BETTER_AUTH_URL="http://localhost:3000"
+
+GITHUB_CLIENT_ID="your_github_client_id"
+GITHUB_CLIENT_SECRET="your_github_client_secret"
+
+GOOGLE_API_KEY="your_google_gemini_api_key"
+TAVILY_API_KEY="your_tavily_api_key"
+
+4. Run Database Migrations
+
+bash
+pnpm prisma migrate deploy
+
+5. Start the Application
+
+bash
 pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open: http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+📈 Future Enhancements
+Multi-agent collaboration.
+Advanced workflow branching.
+Workflow versioning and sharing.
+Execution history and monitoring.
+Additional LLM and API integrations.
+🧪 What This Project Demonstrates
+Full-stack application development.
+Visual workflow orchestration.
+AI agent development using LangGraph.
+LLM and external API integrations.
+OAuth authentication and database management.
+Real-time streaming and state management.
+Modular and scalable application architecture.
+👨‍💻 Developer
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Durgesh | Full Stack Developer
 
-## Learn More
+GitHub: @Durgesh-https
+Repository: AI Multi-Agent Builder
+⭐ Project Vision
 
-To learn more about Next.js, take a look at the following resources:
+Making AI agent development accessible through a visual platform that combines intelligent automation, flexible tool integrations, and powerful workflow orchestration.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Build. Connect. Automate. Execute.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+📄 License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+No license has been specified yet.
