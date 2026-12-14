@@ -17,40 +17,6 @@ Built using Next.js, React, LangGraph, and PostgreSQL, the platform combines AI 
 💬 Interactive Playground: Test agents with real-time streaming responses and tool execution status.
 🛡️ Execution Safety: Configurable runtime safety limits and input validation.
 🧠 System Architecture
-text
-User
-|
-v
-Next.js Application
-|
-v
-GitHub Authentication
-|
-v
-Agent Dashboard
-|
-v
-Visual Workflow Builder
-|
-v
-LangGraph Runtime
-|
-+--------+---------+
-| | |
-v v v
-Gemini Web External
-Search Tools
-| | |
-+--------+---------+
-|
-v
-Agent Response
-|
-v
-Streaming Chat
-
-PostgreSQL + Prisma
-Data Persistence
 
 🛠️ Technology Stack
 Category Technologies
